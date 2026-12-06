@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  Source of the softcopy business card (card/business-card.png), 1050x600 at 2x.
+  Rebuild after editing (see README.md, "Business card"). The QR code
+  (card/qr.svg, card/qr.png, with the logo in the middle) comes from make_qr.py:
+  python make_qr.py "https://fhuad.foslah.com/card/?src=qr" card/qr  (needs segno and pillow)
+  Then the PNG:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+    --hide-scrollbars --force-device-scale-factor=2 --window-size=1050,600 \
+    --allow-file-access-from-files \
+    --screenshot=card/business-card.png card/design/business-card.html
+-->
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Fhuad Balogun business card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1050px; height: 600px; overflow: hidden; }
+  body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #161c2e; background: #fbfaf8;
+    display: grid; grid-template-columns: 380px 1fr; }
+  .side { position: relative; padding: 40px; color: #fff; text-align: center; display: flex; flex-direction: column; justify-content: center;
+    background:
+      radial-gradient(300px 220px at 100% 0%, rgba(255,122,87,.55), transparent 70%),
+      linear-gradient(150deg, #213161, #2e4384); }
+  .photo { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; display: block; margin: 0 auto;
+    border: 6px solid #fff; box-shadow: 0 0 0 4px #ff7a57, 0 16px 40px rgba(0,0,0,.25); }
+  .name { margin: 28px 0 4px; font-size: 34px; font-weight: 800; letter-spacing: -.02em; }
+  .role { margin: 0; color: #ffb39f; font-size: 19px; font-weight: 700; }
+  .contact { margin-top: 24px; display: grid; gap: 6px; font-size: 16px; font-weight: 600; opacity: .95; }
+  .main { display: grid; grid-template-columns: 1fr 250px; gap: 36px; align-items: center; padding: 48px 52px 40px 48px; }
+  h2 { margin: 0 0 22px; color: #213161; font-size: 26px; font-weight: 800; letter-spacing: -.02em; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+  li { display: grid; grid-template-columns: 48px 1fr; gap: 16px; align-items: center; }
+  li img { width: 48px; height: 48px; border-radius: 12px; object-fit: contain; }
+  li strong { display: block; color: #213161; font-size: 20px; }
+  li span { color: #5d6478; font-size: 16px; }
+  .qr { text-align: center; }
+  .qr img { width: 230px; height: 230px; display: block; margin: 0 auto; border-radius: 16px;
+    box-shadow: 0 12px 36px rgba(22,28,46,.12); }
+  .qr p { margin: 16px 0 0; color: #ff7a57; font-weight: 800; font-size: 21px; }
+  .qr small { display: block; margin-top: 4px; color: #5d6478; font-size: 14px; line-height: 1.4; }
+</style>
+</head>
+<body>
+  <div class="side">
+    <img class="photo" src="../img/fhuad.jpg" alt="Fhuad Balogun">
+    <p class="name">Fhuad Balogun</p>
+    <p class="role">Founder, Foslah Technologies</p>
+    <div class="contact">
+      <span>fhuad@foslah.com</span>
+      <span>+234 808 457 8388</span>
+      <span>linkedin.com/in/fhuadeen</span>
+      <span>fhuad.foslah.com</span>
+    </div>
+  </div>
+  <div class="main">
+    <div>
+      <h2>What we build</h2>
+      <ul>
+        <li><img src="../img/fosbiz.png" alt=""><div><strong>Fosbiz Cloud</strong><span>HR and payroll, accounting and CRM</span></div></li>
+        <li><img src="../img/lodgerev.png" alt=""><div><strong>LodgeRev</strong><span>For hotels and shortlets</span></div></li>
+        <li><img src="../img/store-assistant.png" alt=""><div><strong>Foslah Store Assistant</strong><span>AI shopping assistant for online stores</span></div></li>
+      </ul>
+    </div>
+    <div class="qr">
+      <img src="../qr.svg" alt="QR code to fhuad.foslah.com/card">
+      <p>Let's swap contacts</p>
+      <small>Scan to see what we build and save my contact</small>
+    </div>
+  </div>
+</body>
+</html>

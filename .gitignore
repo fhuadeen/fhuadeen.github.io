@@ -1,3 +1,5 @@
 .vscode
 .vscode/
 .DS_Store
+.dev.vars
+.wrangler/
