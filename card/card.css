@@ -1,0 +1,249 @@
+/* The digital business card (card/index.html). Mobile first; the site's own colours
+   (navy and orange, as assets/css/main.css). Only the product icons carry Foslah's. */
+
+:root {
+    --navy: #213161;
+    --orange: #ff7a57;
+    --orange-soft: #fff0eb;
+    --navy-soft: #eef0f6;
+    --ink: #161c2e;
+    --muted: #5d6478;
+    --line: #e8e5df;
+    --surface: #ffffff;
+    --page: #fbfaf8;
+    --danger: #c0264b;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--ink);
+    background:
+        radial-gradient(60rem 30rem at 110% -10%, rgba(255, 122, 87, 0.14), transparent 60%),
+        radial-gradient(40rem 24rem at -20% 0%, rgba(33, 49, 97, 0.10), transparent 60%),
+        var(--page);
+}
+
+a { color: var(--orange); }
+
+h2 {
+    margin: 0 0 0.75rem;
+    color: var(--navy);
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.card {
+    width: 100%;
+    max-width: 30rem;
+    margin: 0 auto;
+    padding: max(1.25rem, env(safe-area-inset-top)) 1rem max(1.5rem, env(safe-area-inset-bottom));
+}
+
+/* Header */
+.card-head {
+    position: relative;
+    padding: 0 1.25rem 1.25rem;
+    text-align: center;
+    background: var(--surface);
+    border-radius: 1.5rem;
+    box-shadow: 0 12px 40px rgba(22, 28, 46, 0.10);
+    overflow: hidden;
+}
+
+.card-banner {
+    height: 7rem;
+    margin: 0 -1.25rem;
+    background:
+        radial-gradient(14rem 8rem at 85% 0%, rgba(255, 122, 87, 0.55), transparent 70%),
+        linear-gradient(135deg, var(--navy), #2e4384);
+}
+
+.card-photo {
+    position: relative;
+    width: 7.5rem;
+    height: 7.5rem;
+    margin: -3.75rem auto 0;
+    border-radius: 50%;
+    border: 4px solid var(--surface);
+    box-shadow: 0 0 0 3px var(--orange), 0 10px 24px rgba(22, 28, 46, 0.18);
+    object-fit: cover;
+}
+
+.card-name {
+    margin: 0.85rem 0 0.15rem;
+    color: var(--navy);
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.card-role {
+    margin: 0;
+    color: var(--orange);
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.card-actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+}
+
+.card-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.7rem 0.25rem;
+    border-radius: 1rem;
+    background: var(--navy-soft);
+    color: var(--navy);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.card-action svg { width: 1.4rem; height: 1.4rem; fill: var(--navy); }
+.card-action:hover svg { fill: var(--orange); }
+.card-action:active { transform: scale(0.96); }
+
+.card-site {
+    display: inline-block;
+    margin: 0.35rem 0 1.25rem;
+    color: var(--muted);
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.card-site:hover { color: var(--orange); }
+
+/* Sections */
+.card-section {
+    margin-top: 1rem;
+    padding: 1.25rem;
+    background: var(--surface);
+    border-radius: 1.5rem;
+    box-shadow: 0 6px 24px rgba(22, 28, 46, 0.06);
+}
+
+.products { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+
+.product {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    color: var(--ink);
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.product:hover { border-color: var(--orange); }
+.product:active { transform: scale(0.99); }
+
+.product img { flex: none; width: 3rem; height: 3rem; border-radius: 0.75rem; object-fit: contain; }
+
+.product-text { display: flex; flex-direction: column; min-width: 0; }
+.product-text strong { font-size: 0.98rem; color: var(--navy); }
+.product-text span { color: var(--muted); font-size: 0.82rem; line-height: 1.4; }
+
+.product-arrow { margin-left: auto; color: var(--orange); font-size: 1.6rem; line-height: 1; }
+
+/* Form */
+.swap-lead { margin: -0.25rem 0 1rem; color: var(--muted); font-size: 0.92rem; }
+
+label { display: block; margin-bottom: 0.3rem; font-size: 0.88rem; font-weight: 600; }
+.optional { color: var(--muted); font-weight: 400; }
+
+input {
+    width: 100%;
+    padding: 0.8rem 0.9rem;
+    border: 1px solid var(--line);
+    border-radius: 0.8rem;
+    background: var(--page);
+    color: var(--ink);
+    font: inherit;
+    font-size: 16px; /* 16px stops iOS zooming into the field */
+}
+
+input:focus { outline: 2px solid var(--orange); outline-offset: 1px; background: var(--surface); }
+input[aria-invalid="true"] { border-color: var(--danger); }
+
+.hint { min-height: 1.1rem; margin: 0.2rem 0 0.6rem; color: var(--danger); font-size: 0.8rem; }
+
+.trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+
+.cf-turnstile { margin-bottom: 0.5rem; }
+
+.alert {
+    margin: 0 0 0.75rem;
+    padding: 0.7rem 0.85rem;
+    border-radius: 0.8rem;
+    background: #fdecef;
+    color: var(--danger);
+    font-size: 0.86rem;
+}
+
+.btn-primary, .btn-secondary {
+    display: block;
+    width: 100%;
+    padding: 0.95rem 1rem;
+    border-radius: 999px;
+    font: inherit;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    border: 0;
+    background: var(--orange);
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(255, 122, 87, 0.35);
+}
+
+.btn-primary:disabled { opacity: 0.7; cursor: progress; }
+
+.btn-secondary {
+    margin-top: 0.75rem;
+    border: 1.5px solid var(--navy);
+    background: transparent;
+    color: var(--navy);
+}
+
+.consent { margin: 0.75rem 0 0; color: var(--muted); font-size: 0.78rem; text-align: center; }
+
+.done {
+    padding: 1rem;
+    border-radius: 1rem;
+    background: var(--orange-soft);
+    outline: none;
+}
+
+.done p { margin: 0; font-size: 0.9rem; }
+.done .done-title { margin-bottom: 0.25rem; font-weight: 700; font-size: 1rem; }
+
+.inapp { margin: 0.6rem 0 0; color: var(--muted); font-size: 0.8rem; text-align: center; }
+
+.card-foot { margin-top: 1.25rem; text-align: center; color: var(--muted); font-size: 0.8rem; }
+.card-foot p { margin: 0; }
+.card-foot a { color: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+}
