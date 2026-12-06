@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+      Fhuad Balogun's digital business card, opened from the QR code (card/qr.svg,
+      pointing at https://fhuad.foslah.com/card/?src=qr). The form posts to the
+      Cloudflare Pages Function functions/api/card-contact.js, which checks
+      Turnstile and sends the answers to the "Business Card contact form"
+      Google Form; then the page opens
+      card/fhuad-balogun.vcf so the visitor can save the contact. See README.md,
+      "Business card".
+    -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7VKP6R44QD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-7VKP6R44QD');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#213161">
+    <meta name="description" content="Fhuad Balogun, Founder of Foslah Technologies: Fosbiz Cloud, LodgeRev and Foslah Store Assistant. Let's swap contacts.">
+    <title>Fhuad Balogun | Let's swap contacts</title>
+    <link rel="icon" href="/assets/imgs/logo.svg" type="image/svg+xml">
+    <link rel="icon" href="/assets/imgs/logo_transparent.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="/card/card.css">
+</head>
+
+<body>
+<main class="card">
+    <header class="card-head">
+        <div class="card-banner" aria-hidden="true"></div>
+        <img src="/card/img/fhuad.jpg" alt="Fhuad Balogun" class="card-photo" width="240" height="240">
+        <h1 class="card-name">Fhuad Balogun</h1>
+        <p class="card-role">Founder, Foslah Technologies</p>
+        <a class="card-site" href="/">fhuad.foslah.com</a>
+        <nav class="card-actions" aria-label="Contact Fhuad">
+            <a href="tel:+2348084578388" class="card-action">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+                <span>Call</span>
+            </a>
+            <a href="https://wa.me/2348084578388?text=Hi%20Fhuad%2C%20we%20just%20swapped%20contacts" class="card-action" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.4 11.4 0 0 1-4.4-3.9 5 5 0 0 1-1-2.7 2.9 2.9 0 0 1 .9-2.2 1 1 0 0 1 .7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.2.3-.1.5a7.9 7.9 0 0 0 1.5 1.8 7.2 7.2 0 0 0 2.1 1.3c.2.1.4.1.5-.1l.8-1c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3a2.3 2.3 0 0 1-.1 1.3z"/></svg>
+                <span>WhatsApp</span>
+            </a>
+            <a href="mailto:fhuad@foslah.com" class="card-action">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.3V17h16V7.3z"/></svg>
+                <span>Email</span>
+            </a>
+            <a href="https://www.linkedin.com/in/fhuadeen/" class="card-action" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zm7 0h3.8v1.55h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5c0-1.2 0-2.75-1.67-2.75s-1.93 1.3-1.93 2.65V21h-4z"/></svg>
+                <span>LinkedIn</span>
+            </a>
+        </nav>
+    </header>
+
+    <section class="card-section" aria-labelledby="products-title">
+        <h2 id="products-title">What we build</h2>
+        <ul class="products">
+            <li>
+                <a href="https://fosbiz.foslah.com/?utm_source=card" class="product" target="_blank" rel="noopener">
+                    <img src="/card/img/fosbiz.png" alt="" width="48" height="48">
+                    <span class="product-text">
+                        <strong>Fosbiz Cloud</strong>
+                        <span>One business suite: HR and payroll, accounting, CRM and AI, with industry solutions on it.</span>
+                    </span>
+                    <span class="product-arrow" aria-hidden="true">&rsaquo;</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://lodgerev.foslah.com/?utm_source=card" class="product" target="_blank" rel="noopener">
+                    <img src="/card/img/lodgerev.png" alt="" width="48" height="48">
+                    <span class="product-text">
+                        <strong>LodgeRev</strong>
+                        <span>For hotels and shortlets: daily room pricing, your own booking site and a guest AI chat.</span>
+                    </span>
+                    <span class="product-arrow" aria-hidden="true">&rsaquo;</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://foslah.com/store-assistant?utm_source=card" class="product" target="_blank" rel="noopener">
+                    <img src="/card/img/store-assistant.png" alt="" width="48" height="48">
+                    <span class="product-text">
+                        <strong>Foslah Store Assistant</strong>
+                        <span>An AI shopping assistant for online stores: answers shoppers, finds products and fills the cart.</span>
+                    </span>
+                    <span class="product-arrow" aria-hidden="true">&rsaquo;</span>
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <section class="card-section swap" aria-labelledby="swap-title">
+        <h2 id="swap-title">Let's swap contacts</h2>
+        <p class="swap-lead">Leave your details and I'll be in touch. Then save mine to your phone.</p>
+
+        <form id="swap-form" novalidate>
+            <label for="swap-name">Name</label>
+            <input id="swap-name" name="name" type="text" autocomplete="name" maxlength="200" required>
+            <p class="hint" id="swap-name-hint"></p>
+
+            <label for="swap-email">Business email</label>
+            <input id="swap-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+            <p class="hint" id="swap-email-hint"></p>
+
+            <label for="swap-phone">Phone or WhatsApp <span class="optional">(optional)</span></label>
+            <input id="swap-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30">
+            <p class="hint" id="swap-phone-hint"></p>
+
+            <div class="trap" aria-hidden="true">
+                <label for="swap-website">Website</label>
+                <input id="swap-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="cf-turnstile" data-sitekey="0x4AAAAAAGffiMAgoMahuMIq" data-size="flexible" data-appearance="interaction-only"></div>
+
+            <p class="alert" id="swap-alert" role="alert" hidden></p>
+
+            <button type="submit" class="btn-primary">Send &amp; save my contact</button>
+            <p class="consent">I use your details only to get in touch with you. See Foslah's <a href="https://foslah.com/privacy" target="_blank" rel="noopener">privacy policy</a>.</p>
+        </form>
+
+        <div id="swap-done" class="done" tabindex="-1" hidden>
+            <p class="done-title">Thanks, I've got your details.</p>
+            <p>Your phone should now offer to save my contact. If it didn't, tap below.</p>
+        </div>
+
+        <a href="/card/fhuad-balogun.vcf" class="btn-secondary" id="save-contact">Just save my contact</a>
+        <p class="inapp" id="inapp-note" hidden>Opened inside an app? If saving doesn't work, open this page in your browser (Safari or Chrome) and tap again.</p>
+    </section>
+
+    <footer class="card-foot">
+        <p><a href="/">fhuad.foslah.com</a> &middot; <a href="https://foslah.com/" target="_blank" rel="noopener">foslah.com</a></p>
+    </footer>
+</main>
+
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="/card/card.js" defer></script>
+</body>
+</html>
